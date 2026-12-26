@@ -1640,6 +1640,7 @@ html[data-theme="dark"] .toast {
 .data-table .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .data-table tbody tr:last-child th, .data-table tbody tr:last-child td { border-bottom: 0; }
 .guide-card .table-note { margin: 0 0 4px; color: var(--text-2); font-size: 0.78rem; line-height: 1.55; }
+.guide-card .table-swipe { display: none; margin: 6px 0 4px; font-size: 12px; font-weight: 700; line-height: 1.4; color: var(--text-2); text-align: right; }
 .guide-card .formula p { margin: 0; color: var(--text-2); font-size: 0.8rem; line-height: 1.65; }
 .guide-card .formula p + p { margin-top: 4px; }
 
@@ -1831,6 +1832,7 @@ html[data-theme="dark"] .toast {
 
 @media (max-width: 760px) {
   .data-table th, .data-table td { min-width: 96px; }
+  .guide-card .table-swipe { display: block; }
 }
 @media (max-width: 560px) {
   .brand-tagline { display: none; }
