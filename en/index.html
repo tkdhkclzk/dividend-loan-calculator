@@ -4,22 +4,36 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Dividend ETF · Loan Interest Cash Flow Calculator</title>
-  <meta name="description" content="A free web tool that estimates the after-tax monthly income from dividend ETFs, the net monthly cash flow after loan interest, and how close your financial income is to the ₩20 million comprehensive taxation threshold.">
-  <meta name="theme-color" content="#0e9f6e">
+  <meta name="description" content="After-tax monthly dividends, net cash flow after loan interest, and Korea&#x27;s ₩20M financial income threshold — free calculator with tables, examples and FAQ.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#f2f5f9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#070c16" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="Dividend ETF · Loan Interest Cash Flow Calculator">
-  <meta property="og:description" content="Estimate after-tax monthly dividends, net cash flow after loan interest, and the ₩20M financial income taxation threshold.">
+  <meta property="og:description" content="After-tax monthly dividends, net cash flow after loan interest, and Korea&#x27;s ₩20M financial income threshold — free calculator with tables, examples and FAQ.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://tkdhkclzk.github.io/dividend-loan-calculator/en/">
-  <meta property="og:site_name" content="Dividend ETF · Loan Interest Cash Flow Calculator">
+  <meta property="og:site_name" content="Hina Insight">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ko_KR">
   <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:image" content="https://tkdhkclzk.github.io/dividend-loan-calculator/charts/dividend-loan-2026-12-26-en.png">
+  <meta property="og:image:alt" content="Bar charts comparing after-tax annual dividends by tax treatment for the same ₩6,000,000 pre-tax dividend, and the investment needed to reach ₩20 million of financial income by yield">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1520">
+  <meta property="og:image:height" content="832">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@SiroiHina">
+  <meta name="twitter:title" content="Dividend ETF · Loan Interest Cash Flow Calculator">
+  <meta name="twitter:description" content="After-tax monthly dividends, net cash flow after loan interest, and Korea&#x27;s ₩20M financial income threshold — free calculator with tables, examples and FAQ.">
+  <meta name="twitter:image" content="https://tkdhkclzk.github.io/dividend-loan-calculator/charts/dividend-loan-2026-12-26-en.png">
+  <meta name="twitter:image:alt" content="Bar charts comparing after-tax annual dividends by tax treatment for the same ₩6,000,000 pre-tax dividend, and the investment needed to reach ₩20 million of financial income by yield">
   <link rel="canonical" href="https://tkdhkclzk.github.io/dividend-loan-calculator/en/">
   <link rel="alternate" hreflang="ko" href="https://tkdhkclzk.github.io/dividend-loan-calculator/">
   <link rel="alternate" hreflang="en" href="https://tkdhkclzk.github.io/dividend-loan-calculator/en/">
   <link rel="alternate" hreflang="ja" href="https://tkdhkclzk.github.io/dividend-loan-calculator/ja/">
   <link rel="alternate" hreflang="x-default" href="https://tkdhkclzk.github.io/dividend-loan-calculator/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230e9f6e'/%3E%3Cpath d='M16 44 L27 31 L37 37 L48 22' fill='none' stroke='white' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
   <script>
     (function () {
       try {
@@ -34,28 +48,43 @@
     })();
   </script>
   <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Dividend ETF · Loan Interest Cash Flow Calculator", "url": "https://tkdhkclzk.github.io/dividend-loan-calculator/en/", "description": "After-tax monthly dividends, net cash flow after loan interest, and Korea's ₩20M financial income threshold — free calculator with tables, examples and FAQ.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "en", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "@id": "https://tkdhkclzk.github.io/dividend-loan-calculator/en/#webapp", "publisher": {"@type": "Organization", "name": "Hina Insight", "url": "https://tkdhkclzk.github.io/web-tools/en/", "logo": {"@type": "ImageObject", "url": "https://tkdhkclzk.github.io/web-tools/charts/hina-insight-logo.png", "width": 600, "height": 600}, "sameAs": ["https://www.instagram.com/hina.insight.kr/", "https://www.threads.com/@hina.insight.kr", "https://x.com/SiroiHina", "https://www.tiktok.com/@hina.insight.kr", "https://www.pinterest.com/hinainsight/", "https://www.youtube.com/channel/UCKfnYVIzfKZQUA1ejw1Xftw"]}, "isPartOf": {"@type": "WebSite", "@id": "https://tkdhkclzk.github.io/web-tools/en/#website", "name": "Free Web Tools Hub", "url": "https://tkdhkclzk.github.io/web-tools/en/"}, "dateModified": "2026-12-26"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Does a negative net monthly cash flow mean I'm losing money?", "acceptedAnswer": {"@type": "Answer", "text": "It means your after-tax monthly dividends are smaller than the monthly loan interest. For example, ₩50,000,000 at a 12% foreign dividend (15.4% tax) pays ₩423,000 a month after tax: at ₩500,000 of interest the gap is −₩77,000, and at ₩400,000 it turns to +₩23,000. The goal is to bring net cash flow to zero or above by adjusting the investment, interest and taxable share together, not just chasing a higher yield."}}, {"@type": "Question", "name": "Where does the 15.4% tax come from?", "acceptedAnswer": {"@type": "Answer", "text": "Foreign/ordinary dividends are taxed at 15.4% — 14% dividend income tax plus 1.4% local income tax — on the pre-tax distribution. This calculator uses that simplified model. In reality, once your financial income exceeds ₩20 million a year the excess is combined with other income at higher marginal rates, and foreign ETFs may also involve foreign tax credits, so the actual bill can differ."}}, {"@type": "Question", "name": "What is the “taxable share” of a Korean target covered call?", "acceptedAnswer": {"@type": "Answer", "text": "Korean-listed covered-call ETFs treat only part of the distribution (for example 15%) as dividend income and tax that part; the rest is treated as capital and not taxed. Choose “Korean target covered call” as the tax treatment and enter the taxable share (e.g. 10–20%) so 15.4% applies only to Pre-tax annual dividends × taxable share. Check each ETF's disclosure for the actual share."}}, {"@type": "Question", "name": "How is the ₩20 million comprehensive taxation threshold decided?", "acceptedAnswer": {"@type": "Answer", "text": "The calculator adds your portfolio's taxable financial income (the full foreign dividend; for Korean covered calls, only the taxable share) and your other financial income, then compares the total with ₩20 million a year. Above that, the excess can be combined with your other income and taxed progressively and may also affect health insurance premiums — the page shows a warning. Amounts marked tax-exempt are left out of the total."}}, {"@type": "Question", "name": "What is the “+10% FX” stress test?", "acceptedAnswer": {"@type": "Answer", "text": "It recalculates with pre-tax distributions of holdings marked “affected by FX” raised by 10%. A higher USD/KRW rate raises the won value of dollar dividends; a lower rate reduces it by the same logic. Only the holdings you mark are changed, so domestic covered calls are not."}}, {"@type": "Question", "name": "How does the reinvestment simulation work?", "acceptedAnswer": {"@type": "Answer", "text": "It simply assumes that the share you choose of each month's after-tax dividends is reinvested and that the investment compounds at the same after-tax yield. It shows the expected monthly dividends after 1, 3 and 5 years and the cash left after the loan interest. Yields, tax rates and share prices are not modeled, so treat it as a reference."}}, {"@type": "Question", "name": "Can I put ISA or pension savings in it?", "acceptedAnswer": {"@type": "Answer", "text": "This calculator uses a simplified model and does not apply the ISA tax-free limit, 9.9% separate taxation, or the pension savings tax credit and pension income tax. Use the ISA · Pension · IRP Tax Savings Calculator for those, and here you can mark the distribution “tax-exempt” only for a rough comparison."}}, {"@type": "Question", "name": "Are the preset yields real?", "acceptedAnswer": {"@type": "Answer", "text": "They are approximate reference numbers from public data: JEPQ about 11%, KODEX 200 Target Weekly about 23%, JEPI about 7.5%, SCHD about 3.8%, TIGER US Dividend Dow Jones about 1.8%, QLD 0%. Actual distributions change every month, so edit them to match the fund's disclosure or the trailing 12-month distribution."}}, {"@type": "Question", "name": "Where are my inputs saved?", "acceptedAnswer": {"@type": "Answer", "text": "They never leave your browser and are saved only in localStorage. Reopening the page keeps your inputs, and “Reset” returns to the example values. Use “Copy summary text” to paste the result into a message."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Free Web Tools Hub", "item": "https://tkdhkclzk.github.io/web-tools/en/"}, {"@type": "ListItem", "position": 2, "name": "Dividend ETF · Loan Interest Cash Flow Calculator", "item": "https://tkdhkclzk.github.io/dividend-loan-calculator/en/"}]}</script>
+  <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4468813451237270" crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V76NEQD7BP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-V76NEQD7BP');
+  </script>
 </head>
 <body>
   <div class="page">
     <header class="site-header">
-      <div class="brand">
-        <div class="brand-mark" aria-hidden="true">
+      <a class="brand" href="./">
+        <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M4 19h16M4 19V5"/>
             <path d="M8 16v-5M12.5 16V8M17 16V5.5"/>
           </svg>
-        </div>
-        <div class="brand-text">
-          <h1>Dividend ETF · Loan Interest Cash Flow Calculator</h1>
-          <p class="tagline">After-tax monthly dividends, net cash flow after loan interest, and the financial income tax threshold — calculated in real time.</p>
-        </div>
-      </div>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Dividend · Loan Cash Flow</span>
+          <span class="brand-tagline">Hina Insight free tool</span>
+        </span>
+      </a>
       <div class="header-actions">
         <nav class="lang-switch" aria-label="Language">
-          <a href="../" lang="ko">KO</a>
-          <a href="./" class="is-active" aria-current="page" lang="en">EN</a>
-          <a href="../ja/" lang="ja">JA</a>
+          <a href="../" lang="ko" hreflang="ko">KO</a>
+          <a href="./" class="is-active" aria-current="page" lang="en" hreflang="en">EN</a>
+          <a href="../ja/" lang="ja" hreflang="ja">JA</a>
         </nav>
+        <a class="hub-link" href="https://tkdhkclzk.github.io/web-tools/en/">← Hub</a>
         <button type="button" class="btn btn-ghost" id="btn-example">Load example</button>
         <button type="button" class="btn btn-ghost" id="btn-reset">Reset</button>
         <button type="button" class="btn btn-icon" id="btn-theme" aria-label="Toggle light/dark theme" title="Toggle light/dark theme">
@@ -65,7 +94,14 @@
       </div>
     </header>
 
-    <main class="layout">
+    <main>
+      <section class="hero" aria-labelledby="h-hero">
+        <p class="hero-eyebrow">Free · No sign-up · No install</p>
+        <h1 id="h-hero">Dividend ETF · Loan Interest Cash Flow Calculator</h1>
+        <p class="hero-sub">See how much of your loan interest your <strong>after-tax monthly dividends</strong> actually cover. The calculator applies the 15.4% dividend tax, the taxable share of Korean covered-call ETFs, the <strong>₩20 million financial-income comprehensive taxation threshold</strong>, and a +10% FX stress test — all on one screen. Example values are pre-filled, so results appear the moment you open it.</p>
+      </section>
+
+      <div class="layout">
       <!-- ===== Inputs ===== -->
       <div class="inputs">
         <section class="card" aria-labelledby="h-loan">
@@ -246,11 +282,218 @@
           <button type="button" class="btn btn-primary" id="btn-copy">Copy summary text</button>
         </div>
       </aside>
+      </div>
+
+      <section class="section" id="guide" aria-labelledby="h-guide">
+        <div class="card guide-card">
+          <h2 id="h-guide">How the dividend ETF · loan interest cash flow is calculated</h2>
+          <p class="guide-lead">This tool shows how much of your monthly loan interest your dividend ETFs cover after tax. The flow is simple: ① enter the monthly loan interest, ② add your dividend ETF holdings, ③ read the net monthly cash flow (after-tax monthly dividends minus interest) and how close you are to Korea's ₩20 million financial-income threshold.</p>
+          <h3>How to use it in 3 steps</h3>
+          <ol class="guide-steps">
+            <li><strong>Enter monthly loan interest</strong> — Enter only the interest portion you pay each month, not the full principal-and-interest payment (e.g. a ₩300 million loan at 4% is about ₩1,000,000 of monthly interest). Use the quick buttons (₩500K / ₩1M / ₩1.5M / ₩2M) or the slider.</li>
+            <li><strong>Enter your dividend portfolio</strong> — Add each holding's name, investment (in ₩10,000 units), annual distribution yield and tax treatment. Preset buttons (JEPQ, KODEX 200 Target Weekly, JEPI, SCHD, TIGER US Dividend Dow Jones, QLD) fill the name, yield, tax mode and FX flag for you; up to 5 holdings. Add other financial income such as deposit or bond interest so it counts toward the threshold check.</li>
+            <li><strong>Read the results</strong> — Check after-tax monthly dividends, net monthly cash flow (dividends − interest), the comprehensive-taxation gauge, and the 1·3·5-year reinvestment projection. “Copy summary text” copies the result as text, and your inputs are saved in this browser.</li>
+          </ol>
+          <h3>Formulas</h3>
+          <div class="formula">
+            <p><strong>Pre-tax annual dividends</strong> = Investment × annual yield &nbsp;·&nbsp; with FX +10% on, holdings marked “affected by FX” are × 1.10</p>
+            <p><strong>Taxable financial income</strong> = Pre-tax annual dividends × taxable share &nbsp;·&nbsp; foreign/ordinary dividend 100% · Korean target covered call: the share you enter · tax-exempt 0%</p>
+            <p><strong>Tax</strong> = Taxable financial income × 15.4% (income tax 14% + local income tax 1.4%)</p>
+            <p><strong>After-tax annual dividends</strong> = Pre-tax annual dividends − Tax &nbsp;·&nbsp; <strong>After-tax monthly dividends</strong> = After-tax annual dividends ÷ 12</p>
+            <p><strong>Net monthly cash flow</strong> = After-tax monthly dividends − Monthly loan interest</p>
+            <p><strong>Financial income for the threshold</strong> = Portfolio taxable financial income + Other financial income &nbsp;·&nbsp; over ₩20 million a year becomes subject to comprehensive taxation</p>
+            <p><strong>Reinvested principal</strong> = Previous principal + After-tax monthly dividends × reinvestment rate (assumes the same after-tax yield repeats every month)</p>
+          </div>
+          <h3>Three comparison tables</h3>
+          <h4 class="table-title">Table 1. Same ₩6,000,000 pre-tax annual dividends, by tax treatment</h4>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th>Tax treatment</th><th>Taxable financial income</th><th>Tax (15.4%)</th><th>After-tax annual</th><th>After-tax monthly</th><th>Share of ₩20M threshold</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Foreign / ordinary dividend ETF</th><td class="num">₩6,000,000</td><td class="num">₩924,000</td><td class="num">₩5,076,000</td><td class="num">₩423,000</td><td class="num">30.0%</td></tr>
+                <tr><th scope="row">Korean target covered call (taxable share 15%)</th><td class="num">₩900,000</td><td class="num">₩138,600</td><td class="num">₩5,861,400</td><td class="num">₩488,450</td><td class="num">4.5%</td></tr>
+                <tr><th scope="row">Korean target covered call (taxable share 30%)</th><td class="num">₩1,800,000</td><td class="num">₩277,200</td><td class="num">₩5,722,800</td><td class="num">₩476,900</td><td class="num">9.0%</td></tr>
+                <tr><th scope="row">Tax-exempt</th><td class="num">₩0</td><td class="num">₩0</td><td class="num">₩6,000,000</td><td class="num">₩500,000</td><td class="num">0%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="field-help table-note">A Korean target covered call is taxed on only its taxable share, so after-tax income is larger for the same pre-tax dividend. “Tax-exempt” is the calculator's simplified mode (ISA and pension accounts follow separate rules).</p>
+          <h4 class="table-title">Table 2. Investment needed to reach ₩20 million of financial income, by yield (foreign/ordinary dividend 15.4%)</h4>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th>Annual yield</th><th>Investment to reach ₩20M</th><th>Pre-tax annual per ₩100M</th><th>After-tax annual per ₩100M</th><th>After-tax monthly per ₩100M</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">3%</th><td class="num">₩666.67M</td><td class="num">₩3,000,000</td><td class="num">₩2,538,000</td><td class="num">₩211,500</td></tr>
+                <tr><th scope="row">5%</th><td class="num">₩400M</td><td class="num">₩5,000,000</td><td class="num">₩4,230,000</td><td class="num">₩352,500</td></tr>
+                <tr><th scope="row">8%</th><td class="num">₩250M</td><td class="num">₩8,000,000</td><td class="num">₩6,768,000</td><td class="num">₩564,000</td></tr>
+                <tr><th scope="row">11%</th><td class="num">₩181.82M</td><td class="num">₩11,000,000</td><td class="num">₩9,306,000</td><td class="num">₩775,500</td></tr>
+                <tr><th scope="row">15%</th><td class="num">₩133.33M</td><td class="num">₩15,000,000</td><td class="num">₩12,690,000</td><td class="num">₩1,057,500</td></tr>
+                <tr><th scope="row">20%</th><td class="num">₩100M</td><td class="num">₩20,000,000</td><td class="num">₩16,920,000</td><td class="num">₩1,410,000</td></tr>
+                <tr><th scope="row">23%</th><td class="num">₩86.96M</td><td class="num">₩23,000,000</td><td class="num">₩19,458,000</td><td class="num">₩1,621,500</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="field-help table-note">For foreign/ordinary dividends the whole pre-tax dividend counts as taxable financial income. A Korean target covered call counts only its taxable share, so the investment needed to hit the threshold is larger.</p>
+          <h4 class="table-title">Table 3. Investment needed to cover ₩500K / ₩1M / ₩1.5M monthly loan interest with dividends (after tax, 15.4%)</h4>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th>Monthly loan interest</th><th>5% yield ETF</th><th>8% yield ETF</th><th>11% yield ETF</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">₩500,000</th><td class="num">₩141.84M</td><td class="num">₩88.65M</td><td class="num">₩64.47M</td></tr>
+                <tr><th scope="row">₩1,000,000</th><td class="num">₩283.69M</td><td class="num">₩177.30M</td><td class="num">₩128.95M</td></tr>
+                <tr><th scope="row">₩1,500,000</th><td class="num">₩425.53M</td><td class="num">₩265.96M</td><td class="num">₩193.42M</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="field-help table-note">The investment that would cover 100% of the monthly interest with after-tax dividends. Investment needed = Monthly interest × 12 ÷ (1 − 15.4%) ÷ annual yield.</p>
+          <figure class="chart-figure">
+            <img src="../charts/dividend-loan-2026-12-26-en.png" width="1520" height="832" alt="Bar charts comparing after-tax annual dividends by tax treatment for the same ₩6,000,000 pre-tax dividend, and the investment needed to reach ₩20 million of financial income by yield" loading="lazy" decoding="async">
+            <figcaption>Figure. Left: after-tax annual dividends for the same ₩6,000,000 pre-tax dividend, by tax treatment. Right: investment needed to reach ₩20 million of financial income, by annual yield (₩100M).</figcaption>
+          </figure>
+          <h3>Three worked examples</h3>
+          <div class="guide-example"><strong>Example 1 — ₩50,000,000 · 12% foreign dividend ETF · ₩500,000 monthly loan interest</strong><br>Pre-tax annual dividends <strong>₩6,000,000</strong> → tax 15.4% ₩924,000 → after-tax annual dividends <strong>₩5,076,000</strong> → after-tax monthly dividends <strong>₩423,000</strong>. After ₩500,000 of monthly interest, net monthly cash flow is <strong>−₩77,000</strong> — a shortfall of ₩77,000 a month. With ₩400,000 interest it is <strong>+₩23,000</strong>; with ₩300,000 it is +₩123,000. Financial income is ₩6,000,000, or 30% of the ₩20 million threshold.</div>
+          <div class="guide-example"><strong>Example 2 — ₩120,000,000 · 23% Korean target covered call · 15% taxable share · ₩1,000,000 monthly loan interest</strong><br>Pre-tax annual dividends are ₩27,600,000. Only 15% — <strong>₩4,140,000</strong> — is taxable, so tax is ₩637,560, after-tax annual dividends <strong>₩26,962,440</strong> and after-tax monthly dividends <strong>₩2,246,870</strong>. After ₩1,000,000 of interest, net monthly cash flow is still <strong>+₩1,246,870</strong>, and the threshold usage is 20.7%. The same ₩120 million in a 23% foreign dividend would pay ₩4,250,400 in tax — about 6.7 times more.</div>
+          <div class="guide-example"><strong>Example 3 (over the threshold) — ₩200,000,000 · JEPQ at 11%</strong><br>Pre-tax annual dividends of <strong>₩22,000,000</strong> exceed the ₩20 million financial income threshold by ₩2,000,000 (110%). Tax at 15.4% is ₩3,388,000 and after-tax annual dividends are ₩18,612,000 (₩<strong>1,551,000</strong> a month). The excess can be combined with your other income and taxed progressively and may affect health insurance premiums, so the page shows a warning.</div>
+          <h3>Common mistakes</h3>
+          <ul>
+            <li><strong>Putting the full principal-and-interest payment in “Monthly loan interest”</strong> — enter only the interest. Check the full monthly payment in the Loan Interest Calculator.</li>
+            <li><strong>Taxing the whole Korean covered-call distribution at 15.4%</strong> — Korean target covered calls are taxed only on the taxable share (e.g. 15%). Choose “Korean target covered call” and enter the taxable share.</li>
+            <li><strong>Treating preset yields as guaranteed</strong> — the preset numbers are approximate figures from public data and distributions change monthly. Replace them with the fund's disclosure or the trailing 12-month distribution.</li>
+            <li><strong>Crossing the ₩20 million threshold without planning</strong> — the excess is combined with your other income and can affect health insurance contributions. Watch the gauge.</li>
+            <li><strong>Marking ISA or pension accounts “tax-exempt” and overstating the result</strong> — ISA is tax-free only up to its limit (₩2 million for the general type) and 9.9% separate taxation above it; pension savings are taxed as pension income when paid out. “Tax-exempt” here is a simplified assumption.</li>
+            <li><strong>Comparing results with the “FX +10%” toggle on</strong> — with it on, holdings marked “affected by FX” are recalculated with 10% higher distributions. Check both off and on.</li>
+          </ul>
+          <p class="guide-more">Related calculators: <a href="https://tkdhkclzk.github.io/web-tools/stock-dividend-calculator/en/">Stock Dividend Calculator</a> · <a href="https://tkdhkclzk.github.io/web-tools/loan-interest-calculator/en/">Loan Interest Calculator</a> · <a href="https://tkdhkclzk.github.io/web-tools/isa-pension-tax-calculator/en/">ISA · Pension · IRP Tax Savings Calculator</a> · <a href="https://tkdhkclzk.github.io/web-tools/compound-growth-calculator/en/">Compound Growth Calculator</a></p>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq" aria-labelledby="h-faq">
+        <div class="section-head">
+          <h2 class="section-title" id="h-faq">Frequently asked questions</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Does a negative net monthly cash flow mean I'm losing money?</summary>
+            <div class="faq-a"><p>It means your after-tax monthly dividends are smaller than the monthly loan interest. For example, ₩50,000,000 at a 12% foreign dividend (15.4% tax) pays ₩423,000 a month after tax: at ₩500,000 of interest the gap is −₩77,000, and at ₩400,000 it turns to +₩23,000. The goal is to bring net cash flow to zero or above by adjusting the investment, interest and taxable share together, not just chasing a higher yield.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Where does the 15.4% tax come from?</summary>
+            <div class="faq-a"><p>Foreign/ordinary dividends are taxed at 15.4% — 14% dividend income tax plus 1.4% local income tax — on the pre-tax distribution. This calculator uses that simplified model. In reality, once your financial income exceeds ₩20 million a year the excess is combined with other income at higher marginal rates, and foreign ETFs may also involve foreign tax credits, so the actual bill can differ.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>What is the “taxable share” of a Korean target covered call?</summary>
+            <div class="faq-a"><p>Korean-listed covered-call ETFs treat only part of the distribution (for example 15%) as dividend income and tax that part; the rest is treated as capital and not taxed. Choose “Korean target covered call” as the tax treatment and enter the taxable share (e.g. 10–20%) so 15.4% applies only to Pre-tax annual dividends × taxable share. Check each ETF's disclosure for the actual share.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>How is the ₩20 million comprehensive taxation threshold decided?</summary>
+            <div class="faq-a"><p>The calculator adds your portfolio's taxable financial income (the full foreign dividend; for Korean covered calls, only the taxable share) and your other financial income, then compares the total with ₩20 million a year. Above that, the excess can be combined with your other income and taxed progressively and may also affect health insurance premiums — the page shows a warning. Amounts marked tax-exempt are left out of the total.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>What is the “+10% FX” stress test?</summary>
+            <div class="faq-a"><p>It recalculates with pre-tax distributions of holdings marked “affected by FX” raised by 10%. A higher USD/KRW rate raises the won value of dollar dividends; a lower rate reduces it by the same logic. Only the holdings you mark are changed, so domestic covered calls are not.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>How does the reinvestment simulation work?</summary>
+            <div class="faq-a"><p>It simply assumes that the share you choose of each month's after-tax dividends is reinvested and that the investment compounds at the same after-tax yield. It shows the expected monthly dividends after 1, 3 and 5 years and the cash left after the loan interest. Yields, tax rates and share prices are not modeled, so treat it as a reference.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Can I put ISA or pension savings in it?</summary>
+            <div class="faq-a"><p>This calculator uses a simplified model and does not apply the ISA tax-free limit, 9.9% separate taxation, or the pension savings tax credit and pension income tax. Use the ISA · Pension · IRP Tax Savings Calculator for those, and here you can mark the distribution “tax-exempt” only for a rough comparison.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Are the preset yields real?</summary>
+            <div class="faq-a"><p>They are approximate reference numbers from public data: JEPQ about 11%, KODEX 200 Target Weekly about 23%, JEPI about 7.5%, SCHD about 3.8%, TIGER US Dividend Dow Jones about 1.8%, QLD 0%. Actual distributions change every month, so edit them to match the fund's disclosure or the trailing 12-month distribution.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Where are my inputs saved?</summary>
+            <div class="faq-a"><p>They never leave your browser and are saved only in localStorage. Reopening the page keeps your inputs, and “Reset” returns to the example values. Use “Copy summary text” to paste the result into a message.</p></div>
+          </details>
+        </div>
+      </section>
+
+      <section class="notes" aria-labelledby="h-notes">
+        <h2 id="h-notes">Assumptions and basis</h2>
+        <ul>
+          <li>Tax is calculated simply as taxable financial income × 15.4%. Progressive comprehensive-taxation rates, foreign tax credits and health insurance premiums are not included.</li>
+          <li>Dividends assume the annual yield you enter stays constant every month. Actual distributions, share prices and exchange rates are not modeled.</li>
+          <li>The reinvestment simulation assumes the chosen share of after-tax monthly dividends is reinvested at the same after-tax yield, compounding monthly.</li>
+          <li>The +10% FX stress applies only to holdings marked “affected by FX”. Domestic holdings (e.g. Korean target covered calls) are left unchanged.</li>
+          <li>Preset yields are approximate figures from public data and are not investment advice. Actual tax rates and distributions vary by ETF, account and year.</li>
+        </ul>
+      </section>
+
+      <section class="section" id="related" aria-labelledby="h-related">
+        <div class="section-head">
+          <h2 class="section-title" id="h-related">More free tools to use with it</h2>
+        </div>
+        <div class="related-grid related-5">
+          <a class="related-card" href="https://tkdhkclzk.github.io/web-tools/en/">
+            <span class="related-tag">Web Tools Hub</span>
+            <strong>Free Web Tools Hub — calculators and converters</strong>
+            <span class="related-desc">All free tools including this dividend ETF · loan interest calculator in one place. No sign-up or install, and new tools are added every day.</span>
+            <span class="related-cta">Browse tools →</span>
+          </a>
+          <a class="related-card" href="https://tkdhkclzk.github.io/web-tools/stock-dividend-calculator/en/">
+            <span class="related-tag">Dividend · Stocks</span>
+            <strong>Stock Dividend Calculator</strong>
+            <span class="related-desc">Estimate after-tax monthly dividends per stock, the amount per payout, the ₩20M threshold share, and the investment needed for a target monthly dividend.</span>
+            <span class="related-cta">Open calculator →</span>
+          </a>
+          <a class="related-card" href="https://tkdhkclzk.github.io/web-tools/loan-interest-calculator/en/">
+            <span class="related-tag">Loan · Interest</span>
+            <strong>Loan Interest Calculator</strong>
+            <span class="related-desc">Compare annuity, equal-principal and bullet repayment, plus grace-period and early-repayment scenarios.</span>
+            <span class="related-cta">Open calculator →</span>
+          </a>
+          <a class="related-card" href="https://tkdhkclzk.github.io/web-tools/isa-pension-tax-calculator/en/">
+            <span class="related-tag">Tax · Savings</span>
+            <strong>ISA · Pension · IRP Tax Savings Calculator</strong>
+            <span class="related-desc">Calculate pension savings and IRP tax credits, ISA tax-free and 9.9% separate-tax savings, and the extra credit for transferring at maturity.</span>
+            <span class="related-cta">Open calculator →</span>
+          </a>
+          <a class="related-card" href="https://tkdhkclzk.github.io/web-tools/compound-growth-calculator/en/">
+            <span class="related-tag">Compound · Invest</span>
+            <strong>Compound Growth Calculator</strong>
+            <span class="related-desc">See the projected value, total contributions and net gains after 5, 10, 20 and 30 years from an initial amount, monthly contribution and annual return.</span>
+            <span class="related-cta">Open simulator →</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="wt-related-tools" aria-labelledby="wt-related-title">
+        <h2 class="wt-related-title" id="wt-related-title">Related reading</h2>
+        <p class="wt-related-label">Blog</p>
+        <ul class="wt-related-list">
+          <li><a class="wt-related-card" href="https://tkdhkclzk.github.io/web-tools/blog/posts/tool-dividend-loan-en.html"><span class="wt-related-kicker">Blog</span><span class="wt-related-name">Do Dividend ETFs Cover Your Loan Interest? Try This Free 1-Minute Calculator</span><span class="wt-related-desc">Your dividend ETFs pay you every month — but after loan interest, how much is really left? Check the 15.4% tax and Korean covered-call taxable share with this calculator.</span></a></li>
+          <li><a class="wt-related-card" href="https://tkdhkclzk.github.io/web-tools/blog/posts/tool-stock-dividend-en.html"><span class="wt-related-kicker">Blog</span><span class="wt-related-name">How Much Do You Need for 1 Million KRW a Month in Dividends? Check in 3 Seconds</span><span class="wt-related-desc">At a 3% yield it is about 400 million KRW; at 5% about 240 million KRW. Find the investment needed for ₩1,000,000 a month in dividends.</span></a></li>
+          <li><a class="wt-related-card" href="https://tkdhkclzk.github.io/web-tools/blog/posts/loan-calculator-en.html"><span class="wt-related-kicker">Blog</span><span class="wt-related-name">Annuity vs Equal Principal vs Bullet: Compare Loan Interest at a Glance</span><span class="wt-related-desc">Enter the loan amount, annual rate and term to compare the monthly payment and total interest of three repayment methods side by side.</span></a></li>
+          <li><a class="wt-related-card" href="https://tkdhkclzk.github.io/web-tools/blog/posts/isa-pension-tax-en.html"><span class="wt-related-kicker">Blog</span><span class="wt-related-name">401(k) vs Roth vs Taxable: $39,936 More After 20 Years?</span><span class="wt-related-desc">Saving $10,000 a year is one thing. Where you put it decides how much of the growth you keep — calculated with the ISA · pension · IRP calculator.</span></a></li>
+        </ul>
+        <p class="wt-related-label">Google Blog</p>
+        <ul class="wt-related-list">
+          <li><a class="wt-related-card" href="https://hina-invest1.blogspot.com/2026/12/dividend-funds-vs-loan-interest-50.html"><span class="wt-related-kicker">Google Blog</span><span class="wt-related-name">Do Dividend ETFs Cover Your Loan Interest? Try This Free 1-Minute Calculator</span><span class="wt-related-desc">The same calculator introduction posted on the Hina Insight Google blog (hina-invest1.blogspot.com).</span></a></li>
+        </ul>
+      </section>
     </main>
 
     <footer class="site-footer">
       <p class="disclaimer">This calculator is a <b>reference simulation</b> only. Actual yields, exchange rates and taxes may change, and this is <b>not investment advice</b>.</p>
-      <p class="footer-meta">Your inputs never leave this browser and are stored only in localStorage. · Tax calculation uses a simplified model.</p>
+      <p class="footer-meta">© 2026 Hina Insight · Your inputs never leave this browser and are stored only in localStorage. · Tax calculation uses a simplified model.</p>
+      <nav class="footer-links" aria-label="Site information">
+        <a href="https://tkdhkclzk.github.io/web-tools/about/en/">About</a>
+        <a href="https://tkdhkclzk.github.io/web-tools/privacy/en/">Privacy Policy</a>
+        <a href="https://tkdhkclzk.github.io/web-tools/contact/en/">Contact</a>
+        <a href="https://tkdhkclzk.github.io/web-tools/disclaimer/en/">Disclaimer</a>
+      </nav>
+      <!-- sns-follow -->
+      <nav class="footer-social" aria-label="Hina Insight on Instagram, Threads and YouTube">
+        <span class="footer-social-label">Follow</span>
+        <a href="https://www.instagram.com/hina.insight.kr/" target="_blank" rel="noopener noreferrer">Instagram @hina.insight.kr</a>
+        <a href="https://www.threads.com/@hina.insight.kr" target="_blank" rel="noopener noreferrer">Threads @hina.insight.kr</a>
+        <a href="https://www.youtube.com/channel/UCqks2Mokh5zv0R060r8q3TA" target="_blank" rel="noopener noreferrer">YouTube @히나의하루</a>
+        <a href="https://www.youtube.com/channel/UCKfnYVIzfKZQUA1ejw1Xftw" target="_blank" rel="noopener noreferrer">YouTube @히나인사이트</a>
+      </nav>
+      <!-- /sns-follow -->
     </footer>
   </div>
 

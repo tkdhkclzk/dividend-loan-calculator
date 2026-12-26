@@ -4,22 +4,36 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>配当ETF・ローン利息 キャッシュフロー計算機</title>
-  <meta name="description" content="配当ETFの税引後月間受取額、ローン利息差引後の純キャッシュフロー、金融所得総合課税（年2,000万ウォン）基準をひと目で計算できる無料のWebツールです。">
-  <meta name="theme-color" content="#0e9f6e">
+  <meta name="description" content="配当ETFの税引後月額配当とローン利息差引後の純キャッシュフロー、金融所得総合課税（年2,000万ウォン）基準を計算する無料ツール。課税方式別の比較表・例・FAQ付き。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#f2f5f9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#070c16" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="配当ETF・ローン利息 キャッシュフロー計算機">
-  <meta property="og:description" content="配当ETFの税引後月間分配金、ローン利息差引後の純キャッシュフロー、金融所得総合課税の基準を計算できます。">
+  <meta property="og:description" content="配当ETFの税引後月額配当とローン利息差引後の純キャッシュフロー、金融所得総合課税（年2,000万ウォン）基準を計算する無料ツール。課税方式別の比較表・例・FAQ付き。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://tkdhkclzk.github.io/dividend-loan-calculator/ja/">
-  <meta property="og:site_name" content="配当ETF・ローン利息 キャッシュフロー計算機">
+  <meta property="og:site_name" content="ヒナインサイト">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:locale:alternate" content="ko_KR">
   <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://tkdhkclzk.github.io/dividend-loan-calculator/charts/dividend-loan-2026-12-26-ja.png">
+  <meta property="og:image:alt" content="同じ税引前年間配当600万ウォンの課税方式別の税引後年間配当と、年間分配率別に金融所得2,000万ウォンへ届く投資額を比較した棒グラフ">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1520">
+  <meta property="og:image:height" content="832">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@SiroiHina">
+  <meta name="twitter:title" content="配当ETF・ローン利息 キャッシュフロー計算機">
+  <meta name="twitter:description" content="配当ETFの税引後月額配当とローン利息差引後の純キャッシュフロー、金融所得総合課税（年2,000万ウォン）基準を計算する無料ツール。課税方式別の比較表・例・FAQ付き。">
+  <meta name="twitter:image" content="https://tkdhkclzk.github.io/dividend-loan-calculator/charts/dividend-loan-2026-12-26-ja.png">
+  <meta name="twitter:image:alt" content="同じ税引前年間配当600万ウォンの課税方式別の税引後年間配当と、年間分配率別に金融所得2,000万ウォンへ届く投資額を比較した棒グラフ">
   <link rel="canonical" href="https://tkdhkclzk.github.io/dividend-loan-calculator/ja/">
   <link rel="alternate" hreflang="ko" href="https://tkdhkclzk.github.io/dividend-loan-calculator/">
   <link rel="alternate" hreflang="en" href="https://tkdhkclzk.github.io/dividend-loan-calculator/en/">
   <link rel="alternate" hreflang="ja" href="https://tkdhkclzk.github.io/dividend-loan-calculator/ja/">
   <link rel="alternate" hreflang="x-default" href="https://tkdhkclzk.github.io/dividend-loan-calculator/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230e9f6e'/%3E%3Cpath d='M16 44 L27 31 L37 37 L48 22' fill='none' stroke='white' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
   <script>
     (function () {
       try {
@@ -34,28 +48,43 @@
     })();
   </script>
   <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "配当ETF・ローン利息 キャッシュフロー計算機", "url": "https://tkdhkclzk.github.io/dividend-loan-calculator/ja/", "description": "配当ETFの税引後月額配当とローン利息差引後の純キャッシュフロー、金融所得総合課税（年2,000万ウォン）基準を計算する無料ツール。課税方式別の比較表・例・FAQ付き。", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "ja", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "@id": "https://tkdhkclzk.github.io/dividend-loan-calculator/ja/#webapp", "publisher": {"@type": "Organization", "name": "ヒナインサイト", "url": "https://tkdhkclzk.github.io/web-tools/ja/", "logo": {"@type": "ImageObject", "url": "https://tkdhkclzk.github.io/web-tools/charts/hina-insight-logo.png", "width": 600, "height": 600}, "sameAs": ["https://www.instagram.com/hina.insight.kr/", "https://www.threads.com/@hina.insight.kr", "https://x.com/SiroiHina", "https://www.tiktok.com/@hina.insight.kr", "https://www.pinterest.com/hinainsight/", "https://www.youtube.com/channel/UCKfnYVIzfKZQUA1ejw1Xftw"]}, "isPartOf": {"@type": "WebSite", "@id": "https://tkdhkclzk.github.io/web-tools/ja/#website", "name": "無料ウェブツールハブ", "url": "https://tkdhkclzk.github.io/web-tools/ja/"}, "dateModified": "2026-12-26"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "月間純キャッシュフローがマイナスなら損ですか？", "acceptedAnswer": {"@type": "Answer", "text": "毎月の税引後配当がローン利息より少ないという意味です。たとえば5,000万ウォン・分配率12%・海外配当（15.4%）なら税引後月額配当は423,000ウォンで、月の利息が50万ウォンなら−77,000ウォン、40万ウォンなら+23,000ウォンです。分配率だけを上げるより、投資額・利息・課税割合をあわせて調整し、純キャッシュフローを0以上にするのが基準です。"}}, {"@type": "Question", "name": "税金15.4%はどう計算されますか？", "acceptedAnswer": {"@type": "Answer", "text": "海外・一般配当には配当所得税14%と地方所得税1.4%を合わせた15.4%を税引前分配金にかけます。この計算機はこの単純モデルで税金を引きます。実際には金融所得総合課税の対象になると超過分が他の所得と合算されてより高い税率が適用されることがあり、海外ETFは外国税額控除などで実際の負担が変わることがあります。"}}, {"@type": "Question", "name": "国内ターゲット・カバードコールの「課税割合」とは？", "acceptedAnswer": {"@type": "Answer", "text": "韓国上場のカバードコールETFは、分配金の一部（例：15%）を配当所得とみなして課税し、残りは資本などとして課税されません。そのため「課税方式」で国内ターゲット・カバードコールを選び課税割合（例：10〜20%）を入れると、税引前年間配当 × 課税割合にだけ15.4%がかかります。実際の割合はETFごとの開示を確認してください。"}}, {"@type": "Question", "name": "金融所得総合課税2,000万ウォンの基準はどう判定しますか？", "acceptedAnswer": {"@type": "Answer", "text": "ポートフォリオの課税対象金融所得（海外配当は全額、国内カバードコールは課税割合の分）と「その他の金融所得」を足して、年2,000万ウォンと比べます。超えると超過分が他の所得と合算して総合課税されることがあり、健康保険料にも影響しうるため画面に警告を表示します。「非課税」にした金額は合計から除きます。"}}, {"@type": "Question", "name": "「為替+10%」のストレステストとは？", "acceptedAnswer": {"@type": "Answer", "text": "「為替の影響」にチェックした銘柄の税引前分配金を10%増やして再計算するシナリオです。為替が上がればドル配当をウォンに替えたときの金額が増えますが、下がればその分減ります。チェックした銘柄とそうでない銘柄（国内カバードコールなど）を分けて反映します。"}}, {"@type": "Question", "name": "再投資シミュレーションはどう計算しますか？", "acceptedAnswer": {"@type": "Answer", "text": "毎月の税引後配当のうち指定した割合を再投資し、投資元本が同じ税引後利回りで複利で増えると単純に仮定します。1・3・5年後の予想月額配当と、ローン利息を引いた後に残る現金を表示します。分配率・税率・株価の変動は反映しないので参考用です。"}}, {"@type": "Question", "name": "ISA・年金貯蓄のような節税口座も入れられますか？", "acceptedAnswer": {"@type": "Answer", "text": "この計算機は単純化したモデルなので、ISAの非課税枠・分離課税（9.9%）や、年金貯蓄の税額控除・年金所得税は別に計算しません。節税口座の比較にはISA・年金貯蓄・IRP節税計算機を使ってください。ここでは該当する分配金を「非課税」にして単純比較する程度にとどめてください。"}}, {"@type": "Question", "name": "プリセットの分配率は実際の数字ですか？", "acceptedAnswer": {"@type": "Answer", "text": "公開資料を参考にしたおおよその参考値です。JEPQ 約11%、KODEX 200ターゲットウィークリー 約23%、JEPI 約7.5%、SCHD 約3.8%、TIGER 米国配当ダウジョーンズ 約1.8%、QLD 0%です。実際の分配率は毎月変わるので、運用会社の開示や直近12か月の分配金で直接修正してください。"}}, {"@type": "Question", "name": "入力した値はどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "サーバーには送信されず、このブラウザ（localStorage）にのみ保存されます。ページを開き直しても入力値が残り、「リセット」で例の値の状態に戻ります。「要約テキストをコピー」で結果をテキストとして貼り付けて共有できます。"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "無料ウェブツールハブ", "item": "https://tkdhkclzk.github.io/web-tools/ja/"}, {"@type": "ListItem", "position": 2, "name": "配当ETF・ローン利息 キャッシュフロー計算機", "item": "https://tkdhkclzk.github.io/dividend-loan-calculator/ja/"}]}</script>
+  <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4468813451237270" crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V76NEQD7BP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-V76NEQD7BP');
+  </script>
 </head>
 <body>
   <div class="page">
     <header class="site-header">
-      <div class="brand">
-        <div class="brand-mark" aria-hidden="true">
+      <a class="brand" href="./">
+        <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M4 19h16M4 19V5"/>
             <path d="M8 16v-5M12.5 16V8M17 16V5.5"/>
           </svg>
-        </div>
-        <div class="brand-text">
-          <h1>配当ETF・ローン利息 キャッシュフロー計算機</h1>
-          <p class="tagline">税引後の月間配当、ローン利息差引後の純キャッシュフロー、金融所得総合課税の基準をリアルタイムで計算します。</p>
-        </div>
-      </div>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">配当・ローン キャッシュフロー</span>
+          <span class="brand-tagline">ヒナインサイト 無料ツール</span>
+        </span>
+      </a>
       <div class="header-actions">
         <nav class="lang-switch" aria-label="言語">
-          <a href="../" lang="ko">KO</a>
-          <a href="../en/" lang="en">EN</a>
-          <a href="./" class="is-active" aria-current="page" lang="ja">JA</a>
+          <a href="../" lang="ko" hreflang="ko">KO</a>
+          <a href="../en/" lang="en" hreflang="en">EN</a>
+          <a href="./" class="is-active" aria-current="page" lang="ja" hreflang="ja">JA</a>
         </nav>
+        <a class="hub-link" href="https://tkdhkclzk.github.io/web-tools/ja/">← ハブ</a>
         <button type="button" class="btn btn-ghost" id="btn-example">例を読み込む</button>
         <button type="button" class="btn btn-ghost" id="btn-reset">リセット</button>
         <button type="button" class="btn btn-icon" id="btn-theme" aria-label="ライト/ダークテーマ切替" title="ライト/ダークテーマ切替">
@@ -65,7 +94,14 @@
       </div>
     </header>
 
-    <main class="layout">
+    <main>
+      <section class="hero" aria-labelledby="h-hero">
+        <p class="hero-eyebrow">無料 · 登録不要 · インストール不要</p>
+        <h1 id="h-hero">配当ETF・ローン利息 キャッシュフロー計算機</h1>
+        <p class="hero-sub">配当ETFの<strong>税引後月額配当</strong>から毎月の<strong>ローン利息</strong>を差し引くと、いくら残るのかをその場で計算します。海外配当の税金15.4%、韓国ターゲット・カバードコールの課税割合、<strong>金融所得総合課税（年2,000万ウォン）の基準</strong>、為替+10%のストレステストまで1画面で確認できます。例の値が入っているので、開いてすぐ結果が出ます。</p>
+      </section>
+
+      <div class="layout">
       <!-- ===== 入力 ===== -->
       <div class="inputs">
         <section class="card" aria-labelledby="h-loan">
@@ -246,11 +282,218 @@
           <button type="button" class="btn btn-primary" id="btn-copy">概要テキストをコピー</button>
         </div>
       </aside>
+      </div>
+
+      <section class="section" id="guide" aria-labelledby="h-guide">
+        <div class="card guide-card">
+          <h2 id="h-guide">配当ETF・ローン利息のキャッシュフロー、こう計算します</h2>
+          <p class="guide-lead">この計算機は「配当でローン利息をどこまで払えるか」を税金まで反映して表示するツールです。手順はシンプルです。①毎月のローン利息を入力し、②配当ETFのポートフォリオを入力し、③税引後月額配当から利息を引いた純キャッシュフローと金融所得の基準線を確認します。</p>
+          <h3>3ステップの使い方</h3>
+          <ol class="guide-steps">
+            <li><strong>毎月のローン利息を入力</strong> — 毎月支払う利息だけを入れます。元利金の返済額全体ではなく利息部分です（例：3億ウォン・年利4%なら月利息は約100万ウォン）。クイックボタン（50・100・150・200万ウォン）やスライダーで変えられます。</li>
+            <li><strong>配当ポートフォリオを入力</strong> — 銘柄名・投資額（万ウォン）・年間分配率・課税方式を入れます。JEPQ・KODEX 200ターゲットウィークリー・JEPI・SCHDなどのプリセットを押すと、銘柄名・分配率・課税方式（為替の影響を含む）が自動で入力され、最大5銘柄まで追加できます。預金・債券の利息など他の金融所得も入れると総合課税の判定に加算されます。</li>
+            <li><strong>結果を確認</strong> — 税引後月額配当、月間純キャッシュフロー（配当−利息）、金融所得総合課税のゲージ、再投資の1・3・5年シミュレーションを確認します。「要約テキストをコピー」で結果をそのまま貼り付けられ、入力値はこのブラウザに自動保存されます。</li>
+          </ol>
+          <h3>計算式</h3>
+          <div class="formula">
+            <p><strong>税引前の年間配当</strong> = 投資額 × 年間分配率 &nbsp;·&nbsp; 為替+10%をオンにすると「為替の影響」銘柄は ×1.10</p>
+            <p><strong>課税対象金融所得</strong> = 税引前の年間配当 × 課税割合 &nbsp;·&nbsp; 海外・一般配当 100% · 国内ターゲット・カバードコールは入力した課税割合 · 非課税 0%</p>
+            <p><strong>税金</strong> = 課税対象金融所得 × 15.4%（所得税14% ＋ 地方所得税1.4%）</p>
+            <p><strong>税引後の年間配当</strong> = 税引前の年間配当 − 税金 &nbsp;·&nbsp; <strong>税引後の月額配当</strong> = 税引後の年間配当 ÷ 12</p>
+            <p><strong>月間純キャッシュフロー</strong> = 税引後の月額配当 − 毎月のローン利息</p>
+            <p><strong>総合課税の対象金融所得</strong> = ポートフォリオの課税対象金融所得 ＋ その他の金融所得 &nbsp;·&nbsp; 年2,000万ウォンを超えると総合課税の対象</p>
+            <p><strong>再投資後の投資元本</strong> = 前月の投資元本 ＋ 税引後の月額配当 × 再投資割合（同じ税引後利回りが毎月続くと仮定）</p>
+          </div>
+          <h3>比較表3つ</h3>
+          <h4 class="table-title">表1. 同じ税引前の年間配当600万ウォン、課税方式別の税金・税引後配当</h4>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th>課税方式</th><th>課税対象金融所得</th><th>税金（15.4%）</th><th>税引後の年間配当</th><th>税引後の月額配当</th><th>2,000万ウォン基準の使用率</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">海外・一般配当ETF</th><td class="num">600万ウォン</td><td class="num">924,000ウォン</td><td class="num">5,076,000ウォン</td><td class="num">423,000ウォン</td><td class="num">30.0%</td></tr>
+                <tr><th scope="row">国内ターゲット・カバードコール（課税割合15%）</th><td class="num">90万ウォン</td><td class="num">138,600ウォン</td><td class="num">5,861,400ウォン</td><td class="num">488,450ウォン</td><td class="num">4.5%</td></tr>
+                <tr><th scope="row">国内ターゲット・カバードコール（課税割合30%）</th><td class="num">180万ウォン</td><td class="num">277,200ウォン</td><td class="num">5,722,800ウォン</td><td class="num">476,900ウォン</td><td class="num">9.0%</td></tr>
+                <tr><th scope="row">非課税</th><td class="num">0ウォン</td><td class="num">0ウォン</td><td class="num">6,000,000ウォン</td><td class="num">500,000ウォン</td><td class="num">0%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="field-help table-note">国内ターゲット・カバードコールは分配金のうち課税割合にだけ15.4%がかかるため、同じ税引前配当でも税引後金額がより大きくなります。非課税は計算機の単純化モードです（ISA・年金貯蓄などは別のルール）。</p>
+          <h4 class="table-title">表2. 年間分配率別・金融所得2,000万ウォンに届く投資額（海外・一般配当15.4%基準）</h4>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th>年間分配率</th><th>2,000万ウォンに届く投資額</th><th>1億ウォン当たり税引前年間配当</th><th>1億ウォン当たり税引後年間配当</th><th>1億ウォン当たり税引後月額配当</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">3%</th><td class="num">6億6,667万ウォン</td><td class="num">300万ウォン</td><td class="num">253.8万ウォン</td><td class="num">21.15万ウォン</td></tr>
+                <tr><th scope="row">5%</th><td class="num">4億ウォン</td><td class="num">500万ウォン</td><td class="num">423万ウォン</td><td class="num">35.25万ウォン</td></tr>
+                <tr><th scope="row">8%</th><td class="num">2億5,000万ウォン</td><td class="num">800万ウォン</td><td class="num">676.8万ウォン</td><td class="num">56.4万ウォン</td></tr>
+                <tr><th scope="row">11%</th><td class="num">1億8,182万ウォン</td><td class="num">1,100万ウォン</td><td class="num">930.6万ウォン</td><td class="num">77.55万ウォン</td></tr>
+                <tr><th scope="row">15%</th><td class="num">1億3,333万ウォン</td><td class="num">1,500万ウォン</td><td class="num">1,269万ウォン</td><td class="num">105.75万ウォン</td></tr>
+                <tr><th scope="row">20%</th><td class="num">1億ウォン</td><td class="num">2,000万ウォン</td><td class="num">1,692万ウォン</td><td class="num">141万ウォン</td></tr>
+                <tr><th scope="row">23%</th><td class="num">8,696万ウォン</td><td class="num">2,300万ウォン</td><td class="num">1,945.8万ウォン</td><td class="num">162.15万ウォン</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="field-help table-note">海外・一般配当は税引前配当の全額が課税対象金融所得です。国内ターゲット・カバードコールは課税割合の分だけ合算されるので、基準に届く投資額は大きくなります。</p>
+          <h4 class="table-title">表3. 月のローン利息50・100・150万ウォンを配当でまかなうのに必要な投資額（税引後・海外/一般配当15.4%基準）</h4>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th>毎月のローン利息</th><th>年5% ETF</th><th>年8% ETF</th><th>年11% ETF</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">月50万ウォン</th><td class="num">1億4,184万ウォン</td><td class="num">8,865万ウォン</td><td class="num">6,447万ウォン</td></tr>
+                <tr><th scope="row">月100万ウォン</th><td class="num">2億8,369万ウォン</td><td class="num">1億7,730万ウォン</td><td class="num">1億2,895万ウォン</td></tr>
+                <tr><th scope="row">月150万ウォン</th><td class="num">4億2,553万ウォン</td><td class="num">2億6,596万ウォン</td><td class="num">1億9,342万ウォン</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="field-help table-note">月の利息を税引後配当で100%まかなうのに必要な投資額です。必要投資額 = 月利息 × 12 ÷ (1 − 15.4%) ÷ 年間分配率。</p>
+          <figure class="chart-figure">
+            <img src="../charts/dividend-loan-2026-12-26-ja.png" width="1520" height="832" alt="同じ税引前年間配当600万ウォンの課税方式別の税引後年間配当と、年間分配率別に金融所得2,000万ウォンへ届く投資額を比較した棒グラフ" loading="lazy" decoding="async">
+            <figcaption>図。左は同じ税引前年間配当600万ウォンを課税方式別に比べた税引後年間配当、右は年間分配率別に金融所得2,000万ウォンへ届く投資額（億ウォン）です。</figcaption>
+          </figure>
+          <h3>計算例3つ</h3>
+          <div class="guide-example"><strong>例1 — 5,000万ウォン・海外配当ETF 年12%・月のローン利息50万ウォン</strong><br>税引前年間配当 <strong>6,000,000ウォン</strong> → 税金15.4% 924,000ウォン → 税引後年間配当 <strong>5,076,000ウォン</strong> → 税引後月額配当 <strong>423,000ウォン</strong>です。ここから月のローン利息50万ウォンを引くと<strong>月間純キャッシュフロー −77,000ウォン</strong>で、毎月7万7,000ウォン不足します。利息が40万ウォンなら<strong>+23,000ウォン</strong>、30万ウォンなら+123,000ウォンに変わります。金融所得は600万ウォンで、2,000万ウォン基準の30%です。</div>
+          <div class="guide-example"><strong>例2 — 1億2,000万ウォン・国内ターゲット・カバードコール 年23%・課税割合15%・月のローン利息100万ウォン</strong><br>税引前年間配当は27,600,000ウォンです。課税対象は15%の<strong>4,140,000ウォン</strong>だけなので税金は637,560ウォン、税引後年間配当 <strong>26,962,440ウォン</strong>、税引後月額配当 <strong>2,246,870ウォン</strong>です。月の利息100万ウォンを引いても<strong>月間純キャッシュフロー +1,246,870ウォン</strong>で、金融所得基準の使用率は20.7%です。同じ1億2,000万ウォンを海外配当23%に入れると税金は4,250,400ウォンで約6.7倍になります。</div>
+          <div class="guide-example"><strong>例3（基準超過）— 2億ウォン・JEPQ 年11%</strong><br>税引前年間配当 <strong>22,000,000ウォン</strong>で、金融所得2,000万ウォンの基準を200万ウォン超えます（110%）。税金15.4%は3,388,000ウォン、税引後年間配当は18,612,000ウォン（月<strong>1,551,000ウォン</strong>）です。基準を超える金額は他の所得と合算して総合課税され、健康保険料にも影響しうるため、画面に警告が表示されます。</div>
+          <h3>よくある間違い</h3>
+          <ul>
+            <li><strong>「毎月のローン利息」に元利金の返済額全体を入れる</strong> — ここには利息だけを入れます。毎月の返済額全体はローン利息計算機で確認してください。</li>
+            <li><strong>国内カバードコールの分配金全体に15.4%をかける</strong> — 国内ターゲット・カバードコールは分配金のうち課税割合（例：15%）にだけ課税されます。「課税方式」で国内ターゲット・カバードコールを選び、課税割合を入れてください。</li>
+            <li><strong>プリセットの分配率を実際の利回りと信じる</strong> — 公開資料を参考にしたおおよその数値で、分配金は毎月変わります。運用会社の開示や直近12か月の実際の分配金で直接修正してください。</li>
+            <li><strong>金融所得2,000万ウォンを超える前に何も準備しない</strong> — 基準を超えると他の所得と合算して総合課税され、健康保険料にも影響することがあります。ゲージで早めに確認しましょう。</li>
+            <li><strong>ISA・年金貯蓄を「非課税」に入れて過大評価する</strong> — ISAは非課税枠（一般型200万ウォン）を超えると9.9%分離課税、年金貯蓄は受取時に年金所得税がかかります。この計算機の「非課税」は単純化した仮定です。</li>
+            <li><strong>「為替+10%」をオンにしたまま結果を比べる</strong> — オンにすると「為替の影響」銘柄の分配金が10%増えるシナリオで再計算されます。オフとオンを両方確認しましょう。</li>
+          </ul>
+          <p class="guide-more">関連する計算機: <a href="https://tkdhkclzk.github.io/web-tools/stock-dividend-calculator/ja/">銘柄別 予想配当金計算機</a> · <a href="https://tkdhkclzk.github.io/web-tools/loan-interest-calculator/ja/">ローン利息計算機</a> · <a href="https://tkdhkclzk.github.io/web-tools/isa-pension-tax-calculator/ja/">ISA・年金貯蓄・IRP 節税計算機</a> · <a href="https://tkdhkclzk.github.io/web-tools/compound-growth-calculator/ja/">複利・積立投資シミュレーター</a></p>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq" aria-labelledby="h-faq">
+        <div class="section-head">
+          <h2 class="section-title" id="h-faq">よくある質問</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>月間純キャッシュフローがマイナスなら損ですか？</summary>
+            <div class="faq-a"><p>毎月の税引後配当がローン利息より少ないという意味です。たとえば5,000万ウォン・分配率12%・海外配当（15.4%）なら税引後月額配当は423,000ウォンで、月の利息が50万ウォンなら−77,000ウォン、40万ウォンなら+23,000ウォンです。分配率だけを上げるより、投資額・利息・課税割合をあわせて調整し、純キャッシュフローを0以上にするのが基準です。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>税金15.4%はどう計算されますか？</summary>
+            <div class="faq-a"><p>海外・一般配当には配当所得税14%と地方所得税1.4%を合わせた15.4%を税引前分配金にかけます。この計算機はこの単純モデルで税金を引きます。実際には金融所得総合課税の対象になると超過分が他の所得と合算されてより高い税率が適用されることがあり、海外ETFは外国税額控除などで実際の負担が変わることがあります。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>国内ターゲット・カバードコールの「課税割合」とは？</summary>
+            <div class="faq-a"><p>韓国上場のカバードコールETFは、分配金の一部（例：15%）を配当所得とみなして課税し、残りは資本などとして課税されません。そのため「課税方式」で国内ターゲット・カバードコールを選び課税割合（例：10〜20%）を入れると、税引前年間配当 × 課税割合にだけ15.4%がかかります。実際の割合はETFごとの開示を確認してください。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>金融所得総合課税2,000万ウォンの基準はどう判定しますか？</summary>
+            <div class="faq-a"><p>ポートフォリオの課税対象金融所得（海外配当は全額、国内カバードコールは課税割合の分）と「その他の金融所得」を足して、年2,000万ウォンと比べます。超えると超過分が他の所得と合算して総合課税されることがあり、健康保険料にも影響しうるため画面に警告を表示します。「非課税」にした金額は合計から除きます。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>「為替+10%」のストレステストとは？</summary>
+            <div class="faq-a"><p>「為替の影響」にチェックした銘柄の税引前分配金を10%増やして再計算するシナリオです。為替が上がればドル配当をウォンに替えたときの金額が増えますが、下がればその分減ります。チェックした銘柄とそうでない銘柄（国内カバードコールなど）を分けて反映します。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>再投資シミュレーションはどう計算しますか？</summary>
+            <div class="faq-a"><p>毎月の税引後配当のうち指定した割合を再投資し、投資元本が同じ税引後利回りで複利で増えると単純に仮定します。1・3・5年後の予想月額配当と、ローン利息を引いた後に残る現金を表示します。分配率・税率・株価の変動は反映しないので参考用です。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>ISA・年金貯蓄のような節税口座も入れられますか？</summary>
+            <div class="faq-a"><p>この計算機は単純化したモデルなので、ISAの非課税枠・分離課税（9.9%）や、年金貯蓄の税額控除・年金所得税は別に計算しません。節税口座の比較にはISA・年金貯蓄・IRP節税計算機を使ってください。ここでは該当する分配金を「非課税」にして単純比較する程度にとどめてください。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>プリセットの分配率は実際の数字ですか？</summary>
+            <div class="faq-a"><p>公開資料を参考にしたおおよその参考値です。JEPQ 約11%、KODEX 200ターゲットウィークリー 約23%、JEPI 約7.5%、SCHD 約3.8%、TIGER 米国配当ダウジョーンズ 約1.8%、QLD 0%です。実際の分配率は毎月変わるので、運用会社の開示や直近12か月の分配金で直接修正してください。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>入力した値はどこに保存されますか？</summary>
+            <div class="faq-a"><p>サーバーには送信されず、このブラウザ（localStorage）にのみ保存されます。ページを開き直しても入力値が残り、「リセット」で例の値の状態に戻ります。「要約テキストをコピー」で結果をテキストとして貼り付けて共有できます。</p></div>
+          </details>
+        </div>
+      </section>
+
+      <section class="notes" aria-labelledby="h-notes">
+        <h2 id="h-notes">計算の前提と基準</h2>
+        <ul>
+          <li>税金は課税対象金融所得 × 15.4% の単純計算です。総合課税の累進税率、外国税額控除、健康保険料は反映しません。</li>
+          <li>配当は入力した年間分配率が毎月一定だと仮定します。実際の分配金・株価・為替の変動は反映しません。</li>
+          <li>再投資シミュレーションは、毎月の税引後配当の指定割合を同じ税引後利回りで複利再投資すると仮定します。</li>
+          <li>為替+10%のストレスは「為替の影響」にチェックした銘柄にだけ適用されます。国内資産（国内ターゲット・カバードコールなど）はそのままです。</li>
+          <li>プリセットの分配率は公開資料を参考にしたおおよその数値で、投資助言ではありません。実際の税率・分配率はETF・口座・年によって変わります。</li>
+        </ul>
+      </section>
+
+      <section class="section" id="related" aria-labelledby="h-related">
+        <div class="section-head">
+          <h2 class="section-title" id="h-related">一緒に使うと便利な無料ツール</h2>
+        </div>
+        <div class="related-grid related-5">
+          <a class="related-card" href="https://tkdhkclzk.github.io/web-tools/ja/">
+            <span class="related-tag">Web Tools ハブ</span>
+            <strong>無料ウェブツールハブ — 計算機・変換ツール集</strong>
+            <span class="related-desc">配当ETF・ローン利息計算機を含むすべての無料ツールを一か所に。登録・インストール不要ですぐ使え、新しいツールが毎日追加されます。</span>
+            <span class="related-cta">ツール一覧へ →</span>
+          </a>
+          <a class="related-card" href="https://tkdhkclzk.github.io/web-tools/stock-dividend-calculator/ja/">
+            <span class="related-tag">配当 · 銘柄</span>
+            <strong>銘柄別 予想配当金計算機</strong>
+            <span class="related-desc">銘柄ごとの税引後月額配当、1回の受取額、金融所得総合課税の割合、目標月額配当に必要な投資額を計算します。</span>
+            <span class="related-cta">計算機を開く →</span>
+          </a>
+          <a class="related-card" href="https://tkdhkclzk.github.io/web-tools/loan-interest-calculator/ja/">
+            <span class="related-tag">ローン · 利息</span>
+            <strong>ローン利息計算機</strong>
+            <span class="related-desc">元利均等・元金均等・満期一括の返済額と、据置期間・繰上返済のシナリオを比較します。</span>
+            <span class="related-cta">計算機を開く →</span>
+          </a>
+          <a class="related-card" href="https://tkdhkclzk.github.io/web-tools/isa-pension-tax-calculator/ja/">
+            <span class="related-tag">税金 · 節税</span>
+            <strong>ISA・年金貯蓄・IRP 節税計算機</strong>
+            <span class="related-desc">年金貯蓄・IRPの税額控除還付額と、ISAの非課税・9.9%分離課税の節税額、満期前移換の追加還付を計算します。</span>
+            <span class="related-cta">計算機を開く →</span>
+          </a>
+          <a class="related-card" href="https://tkdhkclzk.github.io/web-tools/compound-growth-calculator/ja/">
+            <span class="related-tag">複利 · 投資</span>
+            <strong>複利・積立投資シミュレーター</strong>
+            <span class="related-desc">初期投資額・毎月の積立額・年利回りから、5・10・20・30年後の予想資産と累計元本、純利益を計算します。</span>
+            <span class="related-cta">シミュレーターを開く →</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="wt-related-tools" aria-labelledby="wt-related-title">
+        <h2 class="wt-related-title" id="wt-related-title">あわせて読みたい記事</h2>
+        <p class="wt-related-label">ブログ</p>
+        <ul class="wt-related-list">
+          <li><a class="wt-related-card" href="https://tkdhkclzk.github.io/web-tools/blog/posts/tool-dividend-loan-ja.html"><span class="wt-related-kicker">ブログ</span><span class="wt-related-name">配当ETFでローン利息を払っても残る？1分でわかる無料計算ツール</span><span class="wt-related-desc">配当ETFを持っていると毎月配当が入りますが、ローン利息を払ったら実際いくら残るのでしょうか。税金15.4%とカバードコールの課税割合まで計算機で確認。</span></a></li>
+          <li><a class="wt-related-card" href="https://tkdhkclzk.github.io/web-tools/blog/posts/tool-stock-dividend-ja.html"><span class="wt-related-kicker">ブログ</span><span class="wt-related-name">月100万ウォンの配当を受けるには？無料計算ツールで3秒チェック</span><span class="wt-related-desc">配当利回り3%なら4億ウォン、5%なら2億4,000万ウォン。毎月100万ウォンの配当を受けるのに必要な投資額をすぐ計算できます。</span></a></li>
+          <li><a class="wt-related-card" href="https://tkdhkclzk.github.io/web-tools/blog/posts/loan-calculator-ja.html"><span class="wt-related-kicker">ブログ</span><span class="wt-related-name">元利均等・元金均等・満期一括、3,000万円・30年の利息をひと目で比較</span><span class="wt-related-desc">借入額・年利・期間を入力するだけで、3つの返済方式の月々返済額と総利息を並べて比較します。</span></a></li>
+          <li><a class="wt-related-card" href="https://tkdhkclzk.github.io/web-tools/blog/posts/isa-pension-tax-ja.html"><span class="wt-related-kicker">ブログ</span><span class="wt-related-name">iDeCo 月23,000円＋新NISAで20年、約547万円お得</span><span class="wt-related-desc">iDeCoの掛金所得控除と新NISAの非課税メリットを、20年でいくらお得になるか数字で確認します。</span></a></li>
+        </ul>
+        <p class="wt-related-label">Googleブログ</p>
+        <ul class="wt-related-list">
+          <li><a class="wt-related-card" href="https://hina-invest2.blogspot.com/2026/12/500050.html"><span class="wt-related-kicker">Googleブログ</span><span class="wt-related-name">配当ETFでローン利息を払っても残る？1分でわかる無料計算ツール</span><span class="wt-related-desc">ヒナインサイトのGoogleブログ（hina-invest2.blogspot.com）に掲載した同じ計算機の紹介記事です。</span></a></li>
+        </ul>
+      </section>
     </main>
 
     <footer class="site-footer">
       <p class="disclaimer">この計算機は<b>参考用のシミュレーション</b>であり、実際の分配率・為替・税額は変動することがあります。<b>投資助言ではありません</b>。</p>
-      <p class="footer-meta">入力値はサーバーに送信されず、このブラウザ（localStorage）にのみ保存されます。・税計算は簡略化したモデルです。</p>
+      <p class="footer-meta">© 2026 ヒナインサイト · 入力値はサーバーに送信されず、このブラウザ（localStorage）にのみ保存されます。・税計算は簡略化したモデルです。</p>
+      <nav class="footer-links" aria-label="サイト情報">
+        <a href="https://tkdhkclzk.github.io/web-tools/about/ja/">概要</a>
+        <a href="https://tkdhkclzk.github.io/web-tools/privacy/ja/">プライバシーポリシー</a>
+        <a href="https://tkdhkclzk.github.io/web-tools/contact/ja/">お問い合わせ</a>
+        <a href="https://tkdhkclzk.github.io/web-tools/disclaimer/ja/">免責事項</a>
+      </nav>
+      <!-- sns-follow -->
+      <nav class="footer-social" aria-label="ヒナインサイトのInstagram・Threads・YouTube">
+        <span class="footer-social-label">フォロー</span>
+        <a href="https://www.instagram.com/hina.insight.kr/" target="_blank" rel="noopener noreferrer">Instagram @hina.insight.kr</a>
+        <a href="https://www.threads.com/@hina.insight.kr" target="_blank" rel="noopener noreferrer">Threads @hina.insight.kr</a>
+        <a href="https://www.youtube.com/channel/UCqks2Mokh5zv0R060r8q3TA" target="_blank" rel="noopener noreferrer">YouTube @히나의하루</a>
+        <a href="https://www.youtube.com/channel/UCKfnYVIzfKZQUA1ejw1Xftw" target="_blank" rel="noopener noreferrer">YouTube @히나인사이트</a>
+      </nav>
+      <!-- /sns-follow -->
     </footer>
   </div>
 

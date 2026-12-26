@@ -67,6 +67,8 @@ dividend-loan-calculator/
 ├── app.js          # 공통 계산·렌더링·i18n (lang 속성으로 언어 결정)
 ├── sitemap.xml     # 3개 언어 URL + hreflang alternates
 ├── robots.txt      # 크롤링 허용 + sitemap 위치
+├── apple-touch-icon.png
+├── charts/         # OG·본문 차트 이미지 (2026-12-26)
 └── README.md
 ```
 
@@ -104,6 +106,20 @@ python3 -m http.server 8000
 ## ⚖️ 면책 문구
 
 > 이 계산기는 **참고용 시뮬레이션**이며 실제 분배율·환율·세액은 변동될 수 있고, **투자 권유가 아닙니다**.
+
+## 📅 업데이트 이력
+
+- **2026-12-26 — 고도화 & SEO 개선 (KO · EN · JA)**
+  - 상단 히어로(안내 문구) 추가, 헤더에 **허브(Web Tools) 링크**와 `KO | EN | JA` 언어 스위처 유지
+  - **가이드·비교표 3종·차트·계산 예시 3가지·자주 하는 실수·FAQ 9문항·계산 가정** 섹션 추가
+    - 표 1: 같은 세전 연 배당 600만 원, 과세 방식별 세금·세후 배당
+    - 표 2: 연 분배율별 금융소득 2,000만 원 도달 투자금
+    - 표 3: 월 대출이자 50·100·150만 원을 배당으로 덮는 데 필요한 투자금
+    - 차트: `charts/dividend-loan-2026-12-26-{ko,en,ja}.png` (OG 이미지 겸용)
+  - **JSON-LD** `WebApplication` + `FAQPage` + `BreadcrumbList`, `og:image`/`twitter:card`, `apple-touch-icon`, `preconnect`, AdSense·GA4 스크립트 추가
+  - 푸터에 **소개·개인정보처리방침·문의·면책조항(web-tools 4페이지)** 링크와 SNS 팔로우 블록 추가
+  - **함께 쓰면 좋은 무료 도구 5종**(Web Tools 허브·종목별 배당금·대출이자·ISA·연금저축·복리) 및 **자체 블로그·구글 블로그 글** 양방향 링크
+  - 모바일(390px) 비교표는 가로 스와이프(`.table-wrap` + 셀 `min-width: 96px` + `word-break: break-word`)로 읽기 가능
 
 ---
 
